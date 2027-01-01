@@ -9,6 +9,8 @@ extern "C" void placid_quartz();
 int main() {
     validate_upca_barcode();
     compute_trimmed_mean();
+    convolve_image_with_kernel();
+    mod_cycle();
     sable_harbor();
     quiet_marble();
     calm_beacon();
